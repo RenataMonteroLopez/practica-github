@@ -1,1 +1,1 @@
-# practica-github
+Repositorio de práctica
